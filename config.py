@@ -1,0 +1,15 @@
+DB_USERNAME = "root"
+DB_PASSWORD = "1234"
+DB_HOST = "localhost"
+DB_NAME = "finance_db"
+
+SQLALCHEMY_DATABASE_URI = (
+    f"mysql+pymysql://{DB_USERNAME}:{DB_PASSWORD}@{DB_HOST}/{DB_NAME}"
+)
+SQLALCHEMY_TRACK_MODIFICATIONS = False
+
+# JWT CONFIGURATION
+
+JWT_SECRET_KEY = "finance_app_super_secure_jwt_key_2026"
+
+JWT_ACCESS_TOKEN_EXPIRES = 3600
